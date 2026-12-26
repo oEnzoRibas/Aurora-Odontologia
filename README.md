@@ -2,7 +2,8 @@
 
 Landing page de portfólio para uma clínica odontológica fictícia. O projeto demonstra uma experiência completa de descoberta e contato, com direção visual editorial, conteúdo em português e integração opcional de e-mail.
 
-[![CI](https://github.com/oEnzoRibas/Aurora/actions/workflows/ci.yml/badge.svg)](https://github.com/oEnzoRibas/Aurora/actions/workflows/ci.yml)
+
+![Project Status](https://img.shields.io/badge/status-completed-brightgreen) [![CI](https://github.com/oEnzoRibas/Aurora/actions/workflows/ci.yml/badge.svg)](https://github.com/oEnzoRibas/Aurora/actions/workflows/ci.yml)
 
 ## Demonstração da Plataforma
 
